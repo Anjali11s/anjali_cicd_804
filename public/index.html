@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 My Notes</h1>
+            <p>Write, edit, and delete your notes</p>
+        </header>
+
+        <div class="note-editor">
+            <h2 id="editor-title">Create New Note</h2>
+            <input type="text" id="note-title" placeholder="Note Title" autocomplete="off">
+            <textarea id="note-content" rows="5" placeholder="Write your note content here..."></textarea>
+            <div class="editor-actions">
+                <button id="save-note-btn" class="btn save-btn">💾 Save Note</button>
+                <button id="cancel-edit-btn" class="btn cancel-btn" style="display: none;">❌ Cancel</button>
+            </div>
+        </div>
+
+        <div class="notes-list-section">
+            <h2>Your Notes</h2>
+            <div id="notes-container" class="notes-grid">
+                <div class="empty-state">
+                    <p>✨ No notes yet. Create your first note above!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
